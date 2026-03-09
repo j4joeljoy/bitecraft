@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Selection */
+::selection {
+  background-color: #C6A75E;
+  color: #0B3D2E;
+}
+
+/* Base custom utility classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
