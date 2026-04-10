@@ -102,7 +102,7 @@ export default function Loader({ onComplete }) {
             <div ref={logoContainerRef} className="relative z-10 flex flex-col items-center">
                 <img
                     ref={logoRef}
-                    src="/assets/logo-1.png"
+                    src="./assets/logo-1.png"
                     alt="Bite Craft Loading"
                     className="h-32 md:h-48 w-auto object-contain mb-8 drop-shadow-2xl"
                 />

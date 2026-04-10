@@ -45,7 +45,7 @@ export default function Navbar() {
                     {/* Logo */}
                     <div className="flex items-center cursor-pointer z-[100] flex-shrink-0">
                         <img
-                            src="/assets/logo-1.png"
+                            src="./assets/logo-1.png"
                             alt="Bite Craft Logo"
                             className="w-auto object-contain"
                             style={{ height: 'clamp(2.5rem,5vw,5rem)' }}

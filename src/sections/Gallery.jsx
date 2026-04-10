@@ -4,11 +4,11 @@ export default function Gallery() {
     const containerRef = useRef(null);
 
     const galleryImages = [
-        { src: '/assets/img-1.jpg', cls: 'md:col-span-2 md:row-span-2' },
-        { src: '/assets/dp-1.jpg', cls: 'md:col-span-1 md:row-span-1' },
-        { src: '/assets/img-3.jpg', cls: 'md:col-span-1 md:row-span-2' },
-        { src: '/assets/dp-2.jpg', cls: 'md:col-span-1 md:row-span-1' },
-        { src: '/assets/dp-3.jpg', cls: 'md:col-span-2 md:row-span-1' },
+        { src: './assets/img-1.jpg', cls: 'md:col-span-2 md:row-span-2' },
+        { src: './assets/dp-1.jpg', cls: 'md:col-span-1 md:row-span-1' },
+        { src: './assets/img-3.jpg', cls: 'md:col-span-1 md:row-span-2' },
+        { src: './assets/dp-2.jpg', cls: 'md:col-span-1 md:row-span-1' },
+        { src: './assets/dp-3.jpg', cls: 'md:col-span-2 md:row-span-1' },
     ];
 
     return (

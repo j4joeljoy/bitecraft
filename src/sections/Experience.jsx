@@ -55,7 +55,7 @@ export default function Experience() {
             <div className="absolute top-0 right-0 w-full lg:w-[60%] h-full pointer-events-none z-0">
                 <img
                     ref={imageRef}
-                    src="/assets/coffee-beans-splash.png"
+                    src="./assets/coffee-beans-splash.png"
                     alt="Coffee Bean Splash"
                     className="w-full max-w-none h-full object-cover object-top drop-shadow-2xl
                                opacity-15 sm:opacity-35 lg:opacity-100

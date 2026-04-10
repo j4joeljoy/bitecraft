@@ -85,7 +85,7 @@ export default function About() {
                     <div
                         ref={imageRef}
                         className="absolute inset-0 w-full h-[130%] -top-[15%] bg-cover bg-center"
-                        style={{ backgroundImage: 'url(/assets/img-2.jpg)' }}
+                        style={{ backgroundImage: 'url(./assets/img-2.jpg)' }}
                     />
                 </div>
             </div>

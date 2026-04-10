@@ -67,7 +67,7 @@ export default function Hero() {
             <div className="absolute inset-y-0 right-0 w-full lg:w-[60%] z-0 pointer-events-none flex items-stretch justify-end">
                 <img
                     ref={splashRef}
-                    src="/assets/splash.png"
+                    src="./assets/splash.png"
                     alt="Artistic Liquid Splash"
                     className="h-full w-auto max-w-none object-right
                                drop-shadow-[0_40px_80px_rgba(0,0,0,0.9)]

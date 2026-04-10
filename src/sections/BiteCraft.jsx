@@ -5,12 +5,12 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const menuItems = [
-    { id: 1, name: 'Truffle Mushroom Risotto', category: 'Veg',      price: '$24', image: '/assets/dp-1.jpg' },
-    { id: 2, name: 'Wagyu Beef Burger',         category: 'Non-Veg', price: '$32', image: '/assets/dp-2.jpg' },
-    { id: 3, name: 'Burrata Salad',             category: 'Veg',      price: '$18', image: '/assets/dp-3.jpg' },
-    { id: 4, name: 'Lobster Ravioli',           category: 'Specials', price: '$38', image: '/assets/dp-1.jpg' },
-    { id: 5, name: 'Herb Roasted Chicken',      category: 'Non-Veg', price: '$28', image: '/assets/dp-2.jpg' },
-    { id: 6, name: 'Vegan Paella',              category: 'Specials', price: '$26', image: '/assets/dp-3.jpg' },
+    { id: 1, name: 'Truffle Mushroom Risotto', category: 'Veg',      price: '$24', image: './assets/dp-1.jpg' },
+    { id: 2, name: 'Wagyu Beef Burger',         category: 'Non-Veg', price: '$32', image: './assets/dp-2.jpg' },
+    { id: 3, name: 'Burrata Salad',             category: 'Veg',      price: '$18', image: './assets/dp-3.jpg' },
+    { id: 4, name: 'Lobster Ravioli',           category: 'Specials', price: '$38', image: './assets/dp-1.jpg' },
+    { id: 5, name: 'Herb Roasted Chicken',      category: 'Non-Veg', price: '$28', image: './assets/dp-2.jpg' },
+    { id: 6, name: 'Vegan Paella',              category: 'Specials', price: '$26', image: './assets/dp-3.jpg' },
 ];
 
 export default function BiteCraft() {

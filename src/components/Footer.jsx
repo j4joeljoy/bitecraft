@@ -61,7 +61,7 @@ export default function Footer() {
                 >
                     {/* Brand */}
                     <div className="sm:col-span-2 md:col-span-5 lg:col-span-4">
-                        <img src="/assets/logo-1.png" alt="Bite Craft Logo" className="w-auto opacity-90" style={{ height: 'clamp(2.5rem,5vw,3.5rem)', marginBottom: 'clamp(1rem,2vw,1.5rem)' }} />
+                        <img src="./assets/logo-1.png" alt="Bite Craft Logo" className="w-auto opacity-90" style={{ height: 'clamp(2.5rem,5vw,3.5rem)', marginBottom: 'clamp(1rem,2vw,1.5rem)' }} />
                         <p
                             className="font-sans font-light text-cream/60 leading-relaxed"
                             style={{ fontSize: 'clamp(0.75rem,1.2vw,0.875rem)', maxWidth: '17rem', marginBottom: 'clamp(1.5rem,3vw,2rem)' }}
