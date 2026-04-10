@@ -21,8 +21,24 @@ export default {
             },
             boxShadow: {
                 'soft': '0 10px 40px -10px rgba(0,0,0,0.08)',
-            }
+            },
+            screens: {
+                'xs': '480px',
+            },
         },
     },
-    plugins: [],
+    plugins: [
+        // Hide scrollbar but keep scrollable
+        function ({ addUtilities }) {
+            addUtilities({
+                '.no-scrollbar': {
+                    '-ms-overflow-style': 'none',
+                    'scrollbar-width': 'none',
+                    '&::-webkit-scrollbar': {
+                        display: 'none',
+                    },
+                },
+            });
+        },
+    ],
 }

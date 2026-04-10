@@ -3,21 +3,80 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    font-size: 16px;
+  }
+
   body {
     @apply bg-cream text-charcoal;
     overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
   }
 }
 
-/* Custom Selection */
+/* ─── Fluid Typography (scales smoothly from 320px to 1440px) ─── */
+:root {
+  /* Hero title "Everyday With" */
+  --text-hero-h1: clamp(2rem, 8vw, 7rem);
+  /* Hero "Bite Craft" italic */
+  --text-hero-h2: clamp(2.8rem, 11vw, 9rem);
+  /* Section headings */
+  --text-section: clamp(1.75rem, 5vw, 4rem);
+  /* Sub-headings */
+  --text-sub: clamp(1.25rem, 3vw, 2rem);
+  /* Body */
+  --text-body: clamp(0.875rem, 1.5vw, 1.125rem);
+  /* Labels / tags */
+  --text-label: clamp(0.625rem, 1vw, 0.75rem);
+
+  /* Fluid spacing */
+  --space-section: clamp(3rem, 8vw, 10rem);
+  --space-inner:   clamp(1.5rem, 4vw, 6rem);
+  --px-page:       clamp(1rem, 4vw, 3rem);
+}
+
+/* ─── Custom Selection ─── */
 ::selection {
   background-color: #C6A75E;
   color: #0B3D2E;
 }
 
-/* Base custom utility classes */
+/* ─── Utility Classes ─── */
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .text-balance { text-wrap: balance; }
+
+  /* Fluid type helpers */
+  .fluid-hero-h1  { font-size: var(--text-hero-h1); }
+  .fluid-hero-h2  { font-size: var(--text-hero-h2); }
+  .fluid-section  { font-size: var(--text-section); }
+  .fluid-sub      { font-size: var(--text-sub); }
+  .fluid-body     { font-size: var(--text-body); }
+  .fluid-label    { font-size: var(--text-label); }
+
+  /* Fluid spacing helpers */
+  .py-section  { padding-top: var(--space-section); padding-bottom: var(--space-section); }
+  .px-page     { padding-left: var(--px-page); padding-right: var(--px-page); }
+
+  /* Hide scrollbar, keep scrollable */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  /* Smooth hover on touch */
+  @media (hover: none) {
+    .magnetic { cursor: default; }
   }
 }

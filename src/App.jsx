@@ -20,19 +20,24 @@ function App() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
+        // Detect if it's a touch device
+        const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
         // Lenis Smooth Scroll Setup for MAXIMUM smoothness
         const lenis = new Lenis({
-            lerp: 0.05, // The lower the value, the smoother/floatier the scroll (default is ~0.1)
+            lerp: 0.07, // Smooth but not too floaty on mobile
             smoothWheel: true,
             wheelMultiplier: 1,
-            smoothTouch: true, // Enable on mobile touch devices
+            smoothTouch: false, // Disable on mobile – native scroll is smoother on iOS/Android
             touchMultiplier: 2,
+            infinite: false,
         });
 
         // Add smooth scroll for anchor links
-        const handleAnchorClick = (e) => {
-            const target = e.currentTarget;
-            const href = target.getAttribute('href');
+        const handleBodyClick = (e) => {
+            const anchor = e.target.closest('a');
+            if (!anchor) return;
+            const href = anchor.getAttribute('href');
             if (href && href.startsWith('#')) {
                 e.preventDefault();
                 if (href === '#') {
@@ -43,19 +48,19 @@ function App() {
             }
         };
 
-        // Use event delegation on document body to catch all anchor links, even dynamically added ones (like mobile menu)
-        document.body.addEventListener('click', function (e) {
-            const anchor = e.target.closest('a');
-            if (anchor) handleAnchorClick({ currentTarget: anchor, preventDefault: () => e.preventDefault() });
-        });
+        document.body.addEventListener('click', handleBodyClick);
 
         function raf(time) {
             lenis.raf(time);
             requestAnimationFrame(raf);
         }
-        requestAnimationFrame(raf);
+        const rafId = requestAnimationFrame(raf);
 
-        return () => lenis.destroy();
+        return () => {
+            document.body.removeEventListener('click', handleBodyClick);
+            cancelAnimationFrame(rafId);
+            lenis.destroy();
+        };
     }, []);
 
     return (
